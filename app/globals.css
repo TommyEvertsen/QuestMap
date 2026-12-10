@@ -59,3 +59,28 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.quest-marker-badge {
+  display: inline-flex;
+  width: 2rem;
+  height: 2rem;
+  align-items: center;
+  justify-content: center;
+  transform: rotate(-45deg);
+  border: 2px solid white;
+  border-radius: 50% 50% 50% 0;
+  background-color: var(--marker-color);
+  box-shadow: 0 1px 4px #0006;
+  color: white;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.quest-marker-badge > span {
+  transform: rotate(45deg);
+}
+
+.quest-map-div-icon {
+  border: 0;
+  background: transparent;
+}

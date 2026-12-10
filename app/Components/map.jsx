@@ -1,5 +1,6 @@
 "use client";
 
+import { useState } from "react";
 import { MapContainer, TileLayer, LayersControl } from "react-leaflet";
 import MarkerControl from "../leafletControls/MarkerControl";
 import PopUpMarker from "./PopUpMarker";
@@ -8,6 +9,8 @@ import StartCurrentLocation from "../../lib/StartCurrentLocation";
 import "leaflet/dist/leaflet.css";
 
 export default function Map() {
+  const [selectedMarker, setSelectedMarker] = useState("quest");
+
   return (
     <MapContainer
       center={[51.505, -0.09]}
@@ -19,10 +22,13 @@ export default function Map() {
         attribution="&copy; OpenStreetMap contributors"
         url="https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png"
       />
-      <PopUpMarker />
+      <PopUpMarker selectedMarker={selectedMarker} />
       <StartCurrentLocation />
       <LocateMeControl />
-      <MarkerControl />
+      <MarkerControl
+        selectedMarker={selectedMarker}
+        onSelectMarker={setSelectedMarker}
+      />
     </MapContainer>
   );
 }
