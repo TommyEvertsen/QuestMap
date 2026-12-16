@@ -30,7 +30,6 @@ export default function Map() {
         selectedMarker={selectedMarker}
         onSelectMarker={setSelectedMarker}
       />
-      <CommentForm />
     </MapContainer>
   );
 }

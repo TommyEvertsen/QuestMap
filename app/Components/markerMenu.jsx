@@ -46,7 +46,7 @@ export default function MarkerMenu({ selectedMarker, onSelectMarker }) {
       {isOpen && (
         <div
           id="marker-menu-options"
-          className="w-[260px] max-w-[calc(100vw-32px)] rounded-2xl border border-treasure-gold bg-parchment p-3 text-map-navy shadow-2xl"
+          className="max-h-[70dvh] w-[260px] max-w-[calc(100vw-32px)] overflow-y-auto rounded-2xl border border-treasure-gold bg-parchment p-3 text-map-navy shadow-2xl sm:max-h-none sm:overflow-visible"
         >
           <div className="mb-3 flex items-start justify-between gap-3 border-b border-forest-green/20 px-1 pb-3">
             <div>
