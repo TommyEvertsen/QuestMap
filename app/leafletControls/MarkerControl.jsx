@@ -16,7 +16,10 @@ export default function MarkerControl({ selectedMarker, onSelectMarker }) {
   }, []);
 
   return (
-    <div ref={controlRef} className="absolute bottom-4 left-4 z-[1000]">
+    <div
+      ref={controlRef}
+      className="absolute bottom-2 left-2 z-[1000] sm:bottom-4 sm:left-4"
+    >
       <MarkerMenu
         selectedMarker={selectedMarker}
         onSelectMarker={onSelectMarker}

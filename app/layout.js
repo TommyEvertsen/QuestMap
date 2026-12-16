@@ -41,7 +41,6 @@ export default function RootLayout({ children }) {
       <body className="h-dvh flex flex-col overflow-hidden">
         <Header />
         {children}
-        <Footer />
       </body>
     </html>
   );
