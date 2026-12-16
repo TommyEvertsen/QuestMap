@@ -6,6 +6,7 @@ import MarkerControl from "../leafletControls/MarkerControl";
 import PopUpMarker from "./PopUpMarker";
 import LocateMeControl from "../leafletControls/LocateMeControl";
 import StartCurrentLocation from "../../lib/StartCurrentLocation";
+import CommentForm from "./commentForm";
 import "leaflet/dist/leaflet.css";
 
 export default function Map() {
@@ -29,6 +30,7 @@ export default function Map() {
         selectedMarker={selectedMarker}
         onSelectMarker={setSelectedMarker}
       />
+      <CommentForm />
     </MapContainer>
   );
 }
